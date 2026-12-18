@@ -3,15 +3,16 @@
 
 class Node {
 
-    private:
+private:
     double item;
     Node* link;
 
-    public:
+public:
     Node(double item = 0.0, Node* link = nullptr);
     double* getItem();
     Node* getLink();
     void setItem(double item);
     void setLink(Node* link);
 };
+
 #endif

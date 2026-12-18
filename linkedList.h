@@ -1,16 +1,13 @@
 #ifndef LINKEDLIST_H
 #define LINKEDLIST_H
-#include "node.h"
-#include <stdexcept>
-#include <vector>
 
 class LinkedList {
-    private:
+private:
     Node* head;
     Node* tail;
     int length;
 
-    public:
+public:
     LinkedList(const std::vector<double> &items);
     ~LinkedList();
     LinkedList(const LinkedList&) = delete; //no making copies classes that dont contain their subobjects
@@ -32,4 +29,5 @@ class LinkedList {
     getTailPtr**/
     int getLength();
 };
+
 #endif
